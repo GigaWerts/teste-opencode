@@ -1,24 +1,25 @@
-# Teste de integração OpenCode → GitHub
+# OpenCode → GitHub integration test
 
-Repositório criado automaticamente para validar o envio de projetos para
+Repository created automatically to validate pushing projects to
 github.com/GigaWerts.
 
-- Data: 2026-12-11
-- Conta: GigaWerts
-- Protocolo: HTTPS via gh credential helper
+- Date: 2026-12-11
+- Account: GigaWerts
+- Protocol: HTTPS via gh credential helper
 
-## Créditos
+## Credits
 
-- Ferramenta que criou e publicou este repositório: **OpenCode** (<https://opencode.ai>).
-- Marcas, personagens e demais propriedades intelectuais citadas pertencem aos
-  respectivos titulares; este projeto não possui vínculo nem endosso deles.
+- Tool that created and published this repository: **OpenCode** (<https://opencode.ai>).
+- Trademarks, characters and other intellectual property mentioned belong to
+  their respective owners; this project has no affiliation with or endorsement
+  from them.
 
-## Aviso de uso
+## Notice
 
-Projeto de **uso pessoal, sem fins comerciais**. Não é destinado a venda,
-revenda ou distribuição comercial.
+Personal, **non-commercial** use only. Not intended for sale, resale or
+commercial distribution.
 
-## Uso de IA
+## Use of AI
 
-Parte deste projeto foi criada, revisada ou documentada com auxílio de
-ferramentas de IA, incluindo o **OpenCode**.
+Part of this project was created, reviewed or documented with the help of AI
+tools, including **OpenCode**.
